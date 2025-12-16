@@ -1,0 +1,39 @@
+@font-face {
+font-family: Poppins;
+	src: 	url('fonts/poppins.woff2') format('woff2')
+}
+
+body {
+	font-family: Poppins;
+	background: white;
+	color: black;
+}
+
+img{
+width: 100%;
+height : auto;
+}
+
+.container_projet {
+	display: grid;
+	grid-template-columns: 1fr;
+  border: 20px solid greenyellow;
+}
+
+@media only screen and (min-width: 1000px){
+	.container_projet {
+	display: grid;
+	grid-template-columns: 1fr 2fr;
+}
+}
+
+
+
+.titre_2 {
+  border: 10px solid blue;
+}
+
+
+.image_item {
+  border: 10px solid blue;
+}
